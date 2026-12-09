@@ -59,9 +59,9 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name: MIDHUN S** 
+**Name: PRIYAN V** 
 
-**Register No:212224230158** 
+**Register No:212224230211** 
 
 ## Output
 
@@ -82,7 +82,8 @@ else:
     plt.show()
 ```
 
-<img width="276" height="190" alt="image" src="https://github.com/user-attachments/assets/aea8e67a-dcca-4677-b5a5-4978b0a9de15" />
+<img width="309" height="168" alt="Screenshot 2026-12-09 at 9 09 54 AM" src="https://github.com/user-attachments/assets/8edd115e-c03d-43b7-95be-9dacc451626f" />
+
 
 
 
@@ -96,7 +97,8 @@ plt.title("Original Grayscale Image")
 plt.axis("off")
 plt.show()
 ```
-<img width="580" height="365" alt="image" src="https://github.com/user-attachments/assets/9952c445-41e0-4703-98a6-68fb0217fa48" />
+<img width="551" height="319" alt="Screenshot 2026-12-09 at 9 10 15 AM" src="https://github.com/user-attachments/assets/678fdea6-81cf-4b5e-9985-a09463e8dea4" />
+
 
 
 
@@ -112,7 +114,8 @@ plt.title("Global Thresholding")
 plt.axis("off")
 plt.show()
 ```
-<img width="311" height="203" alt="image" src="https://github.com/user-attachments/assets/8bba7eb9-b8a4-4c1c-afea-b6f85f5943e7" />
+<img width="302" height="168" alt="Screenshot 2026-12-09 at 9 10 23 AM" src="https://github.com/user-attachments/assets/176015b0-2807-4e61-adfe-e932e7619f7d" />
+
 
 
 ### Adaptive Thresholding
@@ -132,7 +135,8 @@ plt.title("Adaptive Thresholding")
 plt.axis("off")
 plt.show()
 ```
-<img width="286" height="198" alt="image" src="https://github.com/user-attachments/assets/b520f406-4994-4c46-aa0b-518160bb5166" />
+<img width="282" height="164" alt="Screenshot 2026-12-09 at 9 10 31 AM" src="https://github.com/user-attachments/assets/982d045c-8255-46a2-9cc8-db4619927f9d" />
+
 
 
 
@@ -151,7 +155,7 @@ plt.title("Otsu's Thresholding")
 plt.axis("off")
 plt.show()
 ```
-<img width="280" height="198" alt="image" src="https://github.com/user-attachments/assets/98f4f3d3-4574-4687-812d-bb6c8a31e046" />
+<img width="286" height="170" alt="Screenshot 2026-12-09 at 9 10 40 AM" src="https://github.com/user-attachments/assets/61726669-f07a-439f-87e7-c8a91ad6fa84" />
 
 
 
